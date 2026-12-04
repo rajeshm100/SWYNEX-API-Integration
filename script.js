@@ -1,4 +1,5 @@
-const API_URL = "https://universities.hipolabs.com/search?country=India";
+const API_URL =
+  "https://raw.githubusercontent.com/Hipo/university-domains-list/master/world_universities_and_domains.json";
 
 const searchInput = document.querySelector("#search");
 const status = document.querySelector("#status");
@@ -83,16 +84,22 @@ async function loadUniversities() {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
 
     const data = await response.json();
-    if (!Array.isArray(data)) throw new Error("Unexpected API response");
+    if (!Array.isArray(data)) throw new Error("Unexpected data format");
 
     universities = data.filter(
-      (item) => item && typeof item.name === "string" && item.name.trim()
+      (item) =>
+        item &&
+        item.country === "India" &&
+        typeof item.name === "string" &&
+        item.name.trim()
     );
 
     searchInput.disabled = false;
     renderResults();
   } catch (error) {
-    status.textContent = "Could not load universities. Check your connection and try again.";
+    console.error("University data could not be loaded:", error);
+    status.textContent =
+      "Could not load universities. Check your connection and try again.";
     retryButton.hidden = false;
   }
 }
