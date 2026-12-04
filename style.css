@@ -1,1 +1,101 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #172033;
+  background: #f4f7fb;
+}
 
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.container {
+  width: min(100% - 2rem, 1100px);
+  margin: 0 auto;
+  padding: 2.5rem 0;
+}
+
+h1 {
+  margin-bottom: 0.4rem;
+}
+
+header p,
+footer {
+  color: #526078;
+}
+
+label {
+  display: block;
+  margin: 2rem 0 0.5rem;
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+  max-width: 40rem;
+  padding: 0.8rem;
+  border: 1px solid #8996a9;
+  border-radius: 0.5rem;
+  font: inherit;
+}
+
+input:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 3px;
+}
+
+input:disabled {
+  background: #e8edf4;
+}
+
+#status {
+  margin: 1.5rem 0;
+}
+
+button {
+  padding: 0.65rem 1rem;
+  border: 0;
+  border-radius: 0.5rem;
+  background: #1d4ed8;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+.results {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 1rem;
+}
+
+.card {
+  padding: 1.2rem;
+  border: 1px solid #dbe3ef;
+  border-radius: 0.75rem;
+  background: white;
+}
+
+.card h2 {
+  margin: 0 0 0.6rem;
+  font-size: 1.1rem;
+}
+
+.card p {
+  color: #526078;
+}
+
+.card a {
+  color: #1d4ed8;
+  overflow-wrap: anywhere;
+}
+
+footer {
+  margin-top: 3rem;
+  font-size: 0.9rem;
+}
