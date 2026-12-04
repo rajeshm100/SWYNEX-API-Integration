@@ -3,6 +3,10 @@
 A responsive frontend application for searching a community-maintained
 directory of universities in India.
 
+## Live demo
+
+[Open Indian University Finder](https://rajeshm100.github.io/SWYNEX-API-Integration/)
+
 ## Features
 
 - Search universities by name, ignoring capitalization
@@ -28,7 +32,8 @@ directory of universities in India.
 
    ```bash
    python -m http.server 8000
-If needed, use python3 instead of python. 3. Open http://localhost:8000 in your browser.
+If needed, use python3 instead of python. 
+3. Open http://localhost:8000 in your browser.
 
 Press Ctrl+C in the terminal to stop the server.
 
