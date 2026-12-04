@@ -34,7 +34,8 @@ label {
   font-weight: 600;
 }
 
-input {
+input,
+#stateFilter {
   width: 100%;
   max-width: 40rem;
   padding: 0.8rem;
@@ -44,14 +45,24 @@ input {
 }
 
 input:focus-visible,
+#stateFilter:focus-visible,
 button:focus-visible,
 a:focus-visible {
   outline: 3px solid #2563eb;
   outline-offset: 3px;
 }
 
-input:disabled {
+#stateFilter {
+  cursor: pointer;
+}
+
+input:disabled,
+#stateFilter:disabled {
   background: #e8edf4;
+}
+
+#stateFilter:disabled {
+  cursor: not-allowed;
 }
 
 #status {
@@ -100,24 +111,4 @@ footer {
   font-size: 0.9rem;
 }
 
-#stateFilter {
-  width: 100%;
-  max-width: 400px;
-  padding: 0.75rem 1rem;
-  border: 1px solid #ccc;
-  border-radius: 8px;
-  background-color: #fff;
-  color: #222;
-  font: inherit;
-  cursor: pointer;
-}
-
-#stateFilter:focus-visible {
-  outline: 3px solid #2563eb;
-  outline-offset: 2px;
-}
-
-#stateFilter:disabled {
-  cursor: not-allowed;
-  opacity: 0.6;
-}
+ 
