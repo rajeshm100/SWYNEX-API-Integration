@@ -1,7 +1,8 @@
 # Indian University Finder
 
-A responsive frontend application for searching a community-maintained
-directory of universities in India.
+Indian University Finder is a responsive web app built with HTML, CSS, and
+vanilla JavaScript. It displays Indian universities from a public dataset
+and lets users filter them by name and state.
 
 ## Live demo
 
@@ -10,6 +11,9 @@ directory of universities in India.
 ## Features
 
 - Search universities by name, ignoring capitalization
+- Filter universities by state or province.
+- Find universities whose state is not listed.
+- Combine name search and state filtering.
 - View each university’s state or province when available
 - Open university websites from result cards
 - Loading, empty-result, and error states with a retry button
